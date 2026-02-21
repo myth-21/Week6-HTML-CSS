@@ -1,0 +1,33 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+head{
+    display:flex;
+    justify-content: space-between;
+    background-color: grey;
+}
+.head h1{
+    padding:10px;
+}
+.head p{
+    padding: 10px;
+}
+.head button{
+    background-color: aqua;
+}
+main{
+    margin-top:100px 70px;
+}
+.card{
+    width: 300px;
+    text-align: center;
+}
+.row{
+    display: flex;
+    justify-content: space-around;
+}
+.card button{
+    padding :10px;
+    background-color: gray;
+}

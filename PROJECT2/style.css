@@ -1,0 +1,35 @@
+/*static,relativr,absolute,fixed,sticky*/
+/* relative->relative to current position*/
+/*absolute-> Relative to its positioned parent*/
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    height: 2000px;
+}
+.parent{
+    width: 500px;
+    height: 300px;
+    border: 20px;
+
+}
+.child{
+    height: 100px;
+    width: 100px;
+}
+.child1{
+    position: absolute;
+    background-color: red;
+    left: -50px;
+}
+.child2{
+    background-color: green;
+    position: sticky;
+    top: 100px;
+}
+.child3{
+    background-color: blue;
+    position: fixed;
+}

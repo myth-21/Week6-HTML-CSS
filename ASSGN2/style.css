@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+nav{
+    padding:12px ;
+    background-color: white;
+    color: red;
+}
+main{
+    background-color: red;
+}
+.matter{
+    display: flex;
+    flex-direction: row;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.matter .content{
+    padding: 30px;
+}
+.matter .content #heading{
+    font-size: 4em;
+    
+    font-weight: 100;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card section {
+    flex: 1;
+    width: 300px;
+    background-color: darkred;
+    padding: 30px;
+}
+
+.card section .head{
+    color: white;
+    margin-bottom: 30px;
+}
+.card section p{
+    margin-bottom: 25px;
+    color: brown
+}

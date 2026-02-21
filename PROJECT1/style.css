@@ -1,0 +1,41 @@
+
+.parent{
+    width: 200px;
+    margin: auto;
+    margin-top: 100px;
+    text-align: center;
+    background-color: white;
+    padding: 30px;
+    border: 10px;
+}
+body{
+    background-color:beige;
+    height: 2000px;
+}
+.whatsaap{
+    position: absolute;
+    width: 20px;
+    right: 550px;
+    top: 100px;
+
+}
+.insta{
+    position: fixed;
+    width:20px;
+    right:550px;
+    bottom:50px;
+
+}
+img{
+    width:70%;
+    border-radius: 70px;
+}
+h3{
+    background-color: darkblue;
+    border-radius: 50px;
+    width: 100px;
+    color: white;
+    padding: 10px;
+    margin: auto;
+
+}
